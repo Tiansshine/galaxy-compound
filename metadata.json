@@ -1,0 +1,5 @@
+{
+  "name": "Compound Galaxy",
+  "description": "A 3D visualization of compound interest where wealth is represented as a generating spiral galaxy. Principal forms the stable core, while interest creates expanding, glowing spiral arms.",
+  "requestFramePermissions": []
+}
